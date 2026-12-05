@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Torres Fontanería y Reparaciones</title>
-<meta name="description" content="Fontanero y manitas a domicilio en Badalona, Barcelona y Santa Coloma de Gramenet. Pide cita online y recibe precio por WhatsApp. Desplazamiento 25 €. Tel. 623 53 57 36.">
+<meta name="description" content="Fontanero y manitas a domicilio en Badalona, Barcelona y Santa Coloma de Gramenet. Fontanería, bricolaje y pequeña electricidad. Pide cita online y recibe precio por WhatsApp. Desplazamiento 25 €. Tel. 623 53 57 36.">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Plumber","name":"Torres Fontanería y Reparaciones","telephone":"+34623535736","priceRange":"€","areaServed":["Badalona","Barcelona","Santa Coloma de Gramenet"],"openingHours":"Mo-Sa 09:00-20:30"}
+{"@context":"https://schema.org","@type":"HomeAndConstructionBusiness","name":"Torres Fontanería y Reparaciones","telephone":"+34623535736","priceRange":"€","areaServed":["Badalona","Barcelona","Santa Coloma de Gramenet"],"openingHours":"Mo-Sa 09:00-20:30"}
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -102,7 +102,7 @@ footer .in{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
  <div class="in">
   <div>
    <h1>¿Grifo que gotea, cisterna que no para o desagüe atascado?</h1>
-   <p>Fontanero y manitas a domicilio en Badalona, Barcelona y Santa Coloma. Pide cita aquí, mándame una foto y te digo el precio antes de ir. Sin sorpresas.</p>
+   <p>Fontanería, bricolaje y pequeña electricidad a domicilio en Badalona, Barcelona y Santa Coloma. Pide cita aquí, mándame una foto y te digo el precio antes de ir. Sin sorpresas.</p>
    <div class="cta">
     <a class="btn b-cobre" href="#cita">Pedir cita</a>
     <a class="btn b-blanco" href="tel:+34623535736">Llamar 623 53 57 36</a>
@@ -136,7 +136,7 @@ footer .in{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 <section id="servicios" class="band">
  <div class="in">
   <h2>Qué arreglo</h2>
-  <p class="sub">Trabajos de fontanería y reparaciones del día a día. Si no ves el tuyo, pregúntame.</p>
+  <p class="sub">Fontanería, bricolaje y pequeña electricidad del día a día. Si no ves el tuyo, pregúntame.</p>
   <div class="serv" id="serv"></div>
  </div>
 </section>
@@ -218,11 +218,13 @@ const servicios=[
  ['Duchas','Instalación de duchas y columnas.','<path d="M4 20V8a4 4 0 0 1 8 0"/><path d="M10 8h6"/><path d="M12 12v1M15 12v1M18 12v1M13 16v1M16 16v1"/>'],
  ['Desatascos','Fregaderos, lavabos, duchas y bañeras.','<path d="M12 3v10"/><path d="M8 13h8l-1 8H9z"/>'],
  ['Termos','Instalación y cambio de termos eléctricos.','<rect x="7" y="3" width="10" height="18" rx="4"/><path d="M12 8v5"/><circle cx="12" cy="15" r="1.5"/>'],
+ ['Bricolaje','Montar muebles, colgar estanterías, cuadros, cortinas y espejos.','<path d="M3 21l9-9"/><path d="M12.5 6.5l5 5"/><path d="M14 3l7 7-3 3-7-7z"/>'],
+ ['Pequeña electricidad','Cambio de enchufes, interruptores, lámparas y apliques.','<path d="M13 2L4 14h7l-1 8 9-12h-7z"/>'],
  ['Reparaciones de casa','Esos arreglos pequeños que se te acumulan.','<path d="M14 6l4 4-9 9H5v-4z"/><path d="M13 7l4 4"/>']
 ];
 document.getElementById('serv').innerHTML=servicios.map(s=>`<div class="s">${ico(s[2])}<h3>${s[0]}</h3><p>${s[1]}</p></div>`).join('');
 
-const tipos=['Fuga o goteo','Atasco','Cisterna / váter','Grifo','Termo','Ducha','Otra reparación'];
+const tipos=['Fuga o goteo','Atasco','Cisterna / váter','Grifo','Termo','Ducha','Bricolaje / montaje','Enchufe / luz','Otra reparación'];
 document.getElementById('tipos').innerHTML=tipos.map((t,i)=>`<label class="chip"><input type="checkbox" name="tipo" value="${t}" id="t${i}"><span>${t}</span></label>`).join('');
 
 const dn=['dom','lun','mar','mié','jue','vie','sáb'];
